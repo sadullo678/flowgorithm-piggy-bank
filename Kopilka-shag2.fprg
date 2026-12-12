@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Kopilka shag 2"/>
+        <attribute name="authors" value="student"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-12 04:38:16 "/>
+        <attribute name="created" value="c3R1ZGVudDtTVFVERU5UO0RFU0tUT1A7MjAyNi0xMi0xMjswMjozNjowMCBQTQ=="/>
+        <attribute name="edited" value="c3R1ZGVudDtTVFVERU5UO0RFU0tUT1A7MjAyNi0xMi0xMjswMjozNjowMCBQTQ=="/>
+        <attribute name="edited" value="c2FkdV9sbG82Nzg7SE9NRS1QQzsyMDI2LTEyLTEyOyIwNDozODoxNiAiOzI7MjgwNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="goall" type="Integer" array="False" size=""/>
+            <declare name="saved" type="Integer" array="False" size=""/>
+            <declare name="payment" type="Integer" array="False" size=""/>
+            <declare name="month" type="Integer" array="False" size=""/>
+            <input variable="goall"/>
+            <input variable="saved"/>
+            <input variable="payment"/>
+            <assign variable="month" expression="1"/>
+            <assign variable="saved" expression="saved + payment"/>
+            <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month &amp; &quot;: &quot; &amp; saved" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
