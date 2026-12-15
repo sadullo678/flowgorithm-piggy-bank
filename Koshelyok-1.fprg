@@ -4,20 +4,39 @@
         <attribute name="name" value="Koshelyok-1"/>
         <attribute name="authors" value="Yakubov-Sadullo"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-15 03:26:48 "/>
+        <attribute name="saved" value="2026-12-15 04:07:05 "/>
         <attribute name="created" value="WWFrdWJvdi1TYWR1bGxvO1BDLTA1OzIwMjYtMTItMTU7IjAzOjIwOjMxICI7Mjk4Mg=="/>
-        <attribute name="edited" value="WWFrdWJvdi1TYWR1bGxvO1BDLTA1OzIwMjYtMTItMTU7IjAzOjI2OjQ4ICI7MTszMTA0"/>
+        <attribute name="edited" value="WWFrdWJvdi1TYWR1bGxvO1BDLTA1OzIwMjYtMTItMTU7IjA0OjA3OjA1ICI7MjszMDk4"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="goal, saved, payment, month" type="Integer" array="False" size=""/>
             <input variable="goal"/>
+            <while expression="goal &lt; 0">
+                <output expression="&quot;&#1053;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077; 0&quot;" newline="True"/>
+                <input variable="goal"/>
+            </while>
             <input variable="saved"/>
+            <while expression="saved &lt; 0">
+                <output expression="&quot;&#1053;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077; 0&quot;" newline="True"/>
+                <input variable="saved"/>
+            </while>
             <input variable="payment"/>
-            <assign variable="month" expression="1"/>
-            <assign variable="saved" expression="saved +payment"/>
-            <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month &amp;&quot;:&quot; &amp; saved" newline="True"/>
+            <while expression="payment &lt; 0">
+                <output expression="&quot;&#1053;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077; 0&quot;" newline="True"/>
+                <input variable="saved"/>
+            </while>
+            <input variable="month"/>
+            <if expression="saved &gt;= goal">
+                <then>
+                    <output expression="&quot;&#1062;&#1077;&#1083;&#1100; &#1076;&#1086;&#1089;&#1090;&#1080;&#1075;&#1085;&#1091;&#1090;&#1072;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="saved" expression="saved +payment"/>
+                    <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month &amp;&quot;:&quot; &amp; saved" newline="True"/>
+                </else>
+            </if>
         </body>
     </function>
 </flowgorithm>
