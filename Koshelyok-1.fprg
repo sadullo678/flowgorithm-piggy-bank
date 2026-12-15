@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Koshelyok-1"/>
+        <attribute name="authors" value="Yakubov-Sadullo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 03:26:48 "/>
+        <attribute name="created" value="WWFrdWJvdi1TYWR1bGxvO1BDLTA1OzIwMjYtMTItMTU7IjAzOjIwOjMxICI7Mjk4Mg=="/>
+        <attribute name="edited" value="WWFrdWJvdi1TYWR1bGxvO1BDLTA1OzIwMjYtMTItMTU7IjAzOjI2OjQ4ICI7MTszMTA0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="goal, saved, payment, month" type="Integer" array="False" size=""/>
+            <input variable="goal"/>
+            <input variable="saved"/>
+            <input variable="payment"/>
+            <assign variable="month" expression="1"/>
+            <assign variable="saved" expression="saved +payment"/>
+            <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month &amp;&quot;:&quot; &amp; saved" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
