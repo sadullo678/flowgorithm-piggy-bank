@@ -4,10 +4,10 @@
         <attribute name="name" value="Kopilka final"/>
         <attribute name="authors" value="student"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-12 05:04:03 "/>
+        <attribute name="saved" value="2026-12-17 01:24:15 "/>
         <attribute name="created" value="c3R1ZGVudDtTVFVERU5UO0RFU0tUT1A7MjAyNi0xMi0xMjswMzoxMDowMCBQTQ=="/>
         <attribute name="edited" value="c3R1ZGVudDtTVFVERU5UO0RFU0tUT1A7MjAyNi0xMi0xMjswMzoxMDowMCBQTQ=="/>
-        <attribute name="edited" value="c2FkdV9sbG82Nzg7SE9NRS1QQzsyMDI2LTEyLTEyOyIwNTowNDowMyAiOzE7Mjc5Ng=="/>
+        <attribute name="edited" value="c2FkdV9sbG82Nzg7SE9NRS1QQzsyMDI2LTEyLTE3OyIwMToyNDoxNSAiOzQ7MjgwNQ=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -53,7 +53,7 @@
                             <output expression="&quot;&#1062;&#1077;&#1083;&#1100; &#1076;&#1086;&#1089;&#1090;&#1080;&#1075;&#1085;&#1091;&#1090;&#1072; &#1079;&#1072; &quot; &amp; month &amp; &quot; &#1084;&#1077;&#1089;., &#1074; &#1082;&#1086;&#1087;&#1080;&#1083;&#1082;&#1077; &quot; &amp; saved" newline="True"/>
                         </then>
                         <else>
-                            <output expression="&quot;&#1047;&#1072; 5 &#1083;&#1077;&#1090; &#1085;&#1077; &#1085;&#1072;&#1082;&#1086;&#1087;&#1080;&#1090;&#1100;&quot;" newline="True"/>
+                            <output expression="&quot;&#1047;&#1072; 5 &#1083;&#1077;&#1090; &#1085;&#1077; &#1085;&#1072;&#1082;&#1086;&#1087;&#1080;&#1090;&#1100;.&quot;" newline="True"/>
                         </else>
                     </if>
                 </else>
